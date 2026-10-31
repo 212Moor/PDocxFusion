@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build PyInstaller / Inno Setup
+build/
+dist/
+installer_output/
+*.spec
+
+# Éditeurs / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
